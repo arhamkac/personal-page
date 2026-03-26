@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Arham Kachhara — Personal Portfolio
 
-## Getting Started
+A personal portfolio website built to showcase who I am — builder, poet, artist, explorer. Clean dark aesthetic, editorial image layouts, and real content.
 
-First, run the development server:
+Live at: [arhamkachhara.vercel.app](https://arhamkachhara.vercel.app) *(update with your actual URL)*
+
+## What's inside
+
+- **Hero** — intro with a staggered 3-image grid
+- **About** — a bit about me with overlapping photo layout
+- **Paintings** — 8 original artworks, hidden behind a tap-to-reveal interaction
+- **Poems** — 10 original poems in a tabbed reader with a cinematic banner
+- **Projects** — Mission Sakhi, DigitalTwinAI, EventBrite
+- **Instagram** — links to [@arhamsperspectives](https://www.instagram.com/arhamsperspectives)
+
+## Stack
+
+- [Next.js 16](https://nextjs.org) — App Router
+- [Tailwind CSS v4](https://tailwindcss.com)
+- [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) + Inter — via `next/font`
+- TypeScript
+- Deployed on Vercel
+
+## Running locally
 
 ```bash
+cd portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+portfolio/
+├── app/
+│   ├── layout.tsx       # fonts, metadata
+│   ├── page.tsx         # page composition
+│   └── globals.css      # theme, animations
+├── components/
+│   ├── Nav.tsx
+│   ├── Hero.tsx
+│   ├── About.tsx
+│   ├── Paintings.tsx
+│   ├── Poems.tsx
+│   ├── Projects.tsx
+│   └── Instagram.tsx
+├── lib/
+│   ├── data.ts          # poems, projects, image paths
+│   └── hooks.ts         # useParallax, useReveal
+└── public/
+    ├── Me/              # personal photos (me-1 to me-11)
+    └── Paintings/       # artwork (paint-1 to paint-8)
+```
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Push to GitHub and connect to [Vercel](https://vercel.com). It picks up Next.js automatically — no config needed.

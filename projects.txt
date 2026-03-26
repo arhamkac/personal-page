@@ -1,0 +1,9 @@
+Mission Sakhi-mission-sakhi.vercel.app
+Mission Sakhi is more than just a social platform—it's a safe and secure space where women can connect, share, and find support without the harassment and toxicity often found on mainstream platforms. Our goal is to empower women by providing a truly safe environment for open and honest communication.
+
+DigitalTwinAI-digital-twin-ai-pi.vercel.app
+An AI-powered campus wellness companion that predicts burnout, stress spikes, and academic overload — personalised to your semester, branch, and daily patterns.
+
+EventBrite-event-brite-omega.vercel.app
+A project I built as a freelance one for a construction company to show off what all do they do. It is for EventBrite who have been aleading player in construction across India.
+
